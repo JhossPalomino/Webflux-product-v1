@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: jhoss.palomino
+  data:
+    mongodb:
+      database: 28_jhoss_palomino
+      uri: mongodb+srv://jhosspalominobenito_db:dinosaurio1234@cluster0.e5hdcrv.mongodb.net/?appName=Cluster0
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
